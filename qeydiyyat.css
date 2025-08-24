@@ -194,6 +194,12 @@
     background-color: #e0f0ff;
     border-color: #48b54f;
   }
+  .quiz-question {
+    margin-top: 30px;
+  }
+  h3 {
+    margin-top: 30px;
+  }
 /* Error message box */
   .error-box {
     position: fixed;
@@ -216,6 +222,10 @@
     max-width: 475px;
     text-align: center;
   }
-    
   
-  
+  #zefer_text {
+    text-align: center;
+  }
+  #melumat_text {
+    margin-top: 30px;
+  }
