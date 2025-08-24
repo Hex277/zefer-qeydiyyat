@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zəfər İzinin Kodları - Qeydiyyat</title>
+  <link rel="stylesheet" href="qeydiyyat.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Progress bar -->
+    <div class="progressbar">
+      <div class="progress" id="progress"></div>
+      <div class="progress-step progress-step-active" data-title="Məlumat"></div>
+      <div class="progress-step" data-title="Sənəd"></div>
+      <div class="progress-step" data-title="Motivasiya"></div>
+      <div class="progress-step" data-title="Quiz"></div>
+    </div>
+
+    <!-- Form -->
+    <form id="multiStepForm">
+
+      <!-- Step 1 -->
+      <div class="form-step form-step-active">
+        <h2>1. Məlumat Doldurma</h2>
+        <label>Ad Soyad</label>
+        <input type="text" required>
+
+        <label>Ata adı</label>
+        <input type="text" required>
+
+        <label>Doğum tarixi</label>
+        <input type="date" required>
+
+        <label>Cinsi</label>
+        <select required>
+          <option value="">Seçin</option>
+          <option>Kişi</option>
+          <option>Qadın</option>
+        </select>
+
+        <label>Rayon/Şəhər</label>
+        <select required>
+          <option value="">Seçin</option>
+          <option>Bakı</option>
+          <option>Qarabağ iqtisadi rayonu - Şuşa</option>
+          <option>Gəncə-Daşkəsən iqtisadi rayonu - Gəncə</option>
+        </select>
+        <label>Email ünvanı</label>
+        <input type="email" required>
+
+        <label>Telefon nömrəsi</label>
+        <div class="phone-input">
+        <span>+994</span>
+        <input type="tel" id="phone" name="phone" maxlength="9" placeholder="50 123 45 67" required>
+        </div>
+        <div class="btns-group">
+          <a href="#" class="btn btn-next">Növbəti</a>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="form-step">
+        <h2>2. Sənəd Yükləmə</h2>
+        <label>Şəhid övladı olduğunu təsdiq edən sənəd</label>
+        <input type="file" required>
+
+        <div class="btns-group">
+          <a href="#" class="btn btn-prev">Əvvəlki</a>
+          <a href="#" class="btn btn-next">Növbəti</a>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="form-step">
+        <h2>3. Motivasiya</h2>
+        <label>Niyə bu proqramda iştirak etmək istəyirsiniz?</label>
+        <textarea rows="5" required></textarea>
+
+        <div class="btns-group">
+          <a href="#" class="btn btn-prev">Əvvəlki</a>
+          <a href="#" class="btn btn-next">Növbəti</a>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="form-step" id="step-4">
+        <h2>4. Quiz</h2>
+        <p>Hər fənndən 3 sual cavablayın (Riyaziyyat, İnformatika, İngilis dili)</p>
+    
+        <!-- 📐 Riyaziyyat -->
+        <div class="quiz-category">
+        <h3>📐 Riyaziyyat</h3>
+    
+        <div class="quiz-question" data-question="math1">
+            <p>1. 2x + 5 = 11 tənliyində x neçədir?</p>
+            <button class="quiz-btn" data-value="2">A) 2</button>
+            <button class="quiz-btn" data-value="3">B) 3</button>
+            <button class="quiz-btn" data-value="5">C) 5</button>
+            <button class="quiz-btn" data-value="6">D) 6</button>
+        </div>
+    
+        <div class="quiz-question" data-question="math2">
+            <p>2. 12 və 18-in ƏBOB-u neçədir?</p>
+            <button class="quiz-btn" data-value="2">A) 2</button>
+            <button class="quiz-btn" data-value="3">B) 3</button>
+            <button class="quiz-btn" data-value="6">C) 6</button>
+            <button class="quiz-btn" data-value="9">D) 9</button>
+        </div>
+    
+        <div class="quiz-question" data-question="math3">
+            <p>3. Kvadratın tərəfi 5 sm-dir. Sahəsi neçədir?</p>
+            <button class="quiz-btn" data-value="10">A) 10</button>
+            <button class="quiz-btn" data-value="20">B) 20</button>
+            <button class="quiz-btn" data-value="25">C) 25</button>
+            <button class="quiz-btn" data-value="30">D) 30</button>
+        </div>
+        </div>
+    
+        <!-- 💻 İnformatika -->
+        <div class="quiz-category">
+        <h3>💻 İnformatika</h3>
+    
+        <div class="quiz-question" data-question="info1">
+            <p>1. Kompüterin “beyni” hansıdır?</p>
+            <button class="quiz-btn" data-value="RAM">A) RAM</button>
+            <button class="quiz-btn" data-value="SSD">B) SSD</button>
+            <button class="quiz-btn" data-value="CPU">C) CPU</button>
+            <button class="quiz-btn" data-value="Monitor">D) Monitor</button>
+        </div>
+    
+        <div class="quiz-question" data-question="info2">
+            <p>2. Faylların uzun müddət saxlanması üçün hansı yaddaş istifadə olunur?</p>
+            <button class="quiz-btn" data-value="RAM">A) RAM</button>
+            <button class="quiz-btn" data-value="HDD">B) Hard disk</button>
+            <button class="quiz-btn" data-value="Cache">C) Keş</button>
+            <button class="quiz-btn" data-value="CPU">D) Prosessor</button>
+        </div>
+    
+        <div class="quiz-question" data-question="info3">
+            <p>3. Microsoft Word hansı iş üçün istifadə olunur?</p>
+            <button class="quiz-btn" data-value="Table">A) Cədvəl yaratmaq</button>
+            <button class="quiz-btn" data-value="Text">B) Mətn redaktəsi</button>
+            <button class="quiz-btn" data-value="Video">C) Video montaj</button>
+            <button class="quiz-btn" data-value="Network">D) Şəbəkə bağlantısı</button>
+        </div>
+        </div>
+    
+        <!-- 🇬🇧 İngilis dili -->
+        <div class="quiz-category">
+        <h3>İngilis dili</h3>
+    
+        <div class="quiz-question" data-question="eng1">
+            <p>1. Which sentence is correct?</p>
+            <button class="quiz-btn" data-value="She go">A) She go to school.</button>
+            <button class="quiz-btn" data-value="She goes">B) She goes to school.</button>
+            <button class="quiz-btn" data-value="She going">C) She going to school.</button>
+            <button class="quiz-btn" data-value="She gone">D) She gone to school.</button>
+        </div>
+    
+        <div class="quiz-question" data-question="eng2">
+            <p>2. What is the past tense of “buy”?</p>
+            <button class="quiz-btn" data-value="buyed">A) buyed</button>
+            <button class="quiz-btn" data-value="buied">B) buied</button>
+            <button class="quiz-btn" data-value="bought">C) bought</button>
+            <button class="quiz-btn" data-value="buying">D) buying</button>
+        </div>
+    
+        <div class="quiz-question" data-question="eng3">
+            <p>3. Fill in the blank: “I have lived here _____ 5 years.”</p>
+            <button class="quiz-btn" data-value="since">A) since</button>
+            <button class="quiz-btn" data-value="for">B) for</button>
+            <button class="quiz-btn" data-value="during">C) during</button>
+            <button class="quiz-btn" data-value="at">D) at</button>
+        </div>
+        </div>
+    
+        <div class="btns-group">
+            <a href="#" class="btn btn-prev">Əvvəlki</a>
+            <a href="#" class="btn btn-next">Növbəti</a>
+          </div>
+      </div>
+  
+    </form>
+    <!-- Step 5 – Təsdiq mesajı -->
+    <div class="form-step" id="step-5">
+        <h2>Qeydiyyat Tamamlandı ✅</h2>
+        <p>Sizin qeydiyyatınız uğurla tamamlandı! <br>
+            Dərslər başlamadan bir neçə gün öncə sizə əlavə məlumat göndəriləcək.</p>
+    </div>
+  
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 10px;
+  }
+  
+  .container {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 500px;
+    min-height: 350px;
+    width: 100%;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    
+  }
+  
+  h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+  }
+  
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  textarea {
+    resize: none;
+  }
+  
+  .btns-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    background: #48b54f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #27972e;
+  }
+  
+  /* Progress bar */
+  .progressbar {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin-bottom: 40px;
+  }
+  
+  /* Arxa xətt (boru) */
+  .progressbar::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    height: 6px;
+    width: 99%;
+    background-color: #def5e3;
+    z-index: 1; /* dairələrin arxasında */
+  }
+  
+  /* Keçilən hissə */
+  .progress {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    height: 4px;
+    background-color: #48b54f;
+    width: 0%;
+    z-index: 2;
+    transition: width 0.4s;
+  }
+  
+  /* Step dairələri */
+  .progress-step {
+    width: 20px;
+    height: 20px;
+    background-color: #caeed0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 3; /* xəttin üzərində olsun */
+  }
+  
+  /* Aktiv step */
+  .progress-step-active {
+    background-color: #48b54f;
+  }
+  
+  /* Step adı – dairənin altında */
+  .progress-step::after {
+    content: attr(data-title);
+    position: absolute;
+    top: 30px; /* dairənin altına */
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    color: #666;
+    white-space: nowrap;
+    text-align: center;
+  }
+  
+  .form-step {
+    display: none;
+    margin-top: 80px;
+  }
+  .form-step-active {
+    display: block;
+  }
+  
+  .phone-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-top: 5px;
+    height: 40px;
+  }
+  
+  .phone-input span {
+    margin-right: 5px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .phone-input input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 18px;
+    margin-top: 0px;
+  }
+  
+  #quiz_fenn {
+    margin-top: 30px;
+  }
+  .quiz-btn {
+    display: block;           /* Buton blok kimi göstərilsin */
+    margin: 5px 0;
+    padding: 10px;
+    width: 100%;
+    text-align: left;
+    border: 2px solid #bbbbbb;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #000;
+    font-size: 16px;
+    cursor: pointer;
+    box-sizing: border-box;
+  }
+  
+  .quiz-btn:hover {
+    border-color: #48b54f;
+  }
+  
+  .quiz-btn.selected {
+    background-color: #e0f0ff;
+    border-color: #48b54f;
+  }
+/* Error message box */
+  .error-box {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255, 255, 255, 0.685); 
+    color: #ff0000;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    z-index: 9999;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: none; 
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border: 2px solid #ff0000; 
+    width: 80%;
+    max-width: 475px;
+    text-align: center;
+  }
+    
+  
+  
